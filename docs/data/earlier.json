@@ -1,0 +1,8 @@
+{
+  "name": "哔哩哔哩主页",
+  "url": "https://space.bilibili.com/2/video",
+  "handler": "BilibiliSpaceVideo",
+  "media": 0,
+  "images": 0,
+  "error": "ERROR: [BilibiliSpaceVideo] 2: Request is blocked by server (412), please wait and try later."
+}

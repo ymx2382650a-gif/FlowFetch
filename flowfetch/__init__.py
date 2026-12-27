@@ -1,0 +1,5 @@
+"""拾流 FlowFetch — personal media desktop tools."""
+NAME = "拾流"
+EN_NAME = "FlowFetch"
+VERSION = "1.0.1"
+HOST = "app.flowfetch.desktop"

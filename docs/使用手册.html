@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第一次使用拾流 · 拾流</title><link rel="icon" href="images/flow.png"><link rel="stylesheet" href="guide.css"></head>
+<body id="top"><nav><div><a class="brand" href="使用手册.html"><img src="images/flow.png" alt="">拾流 <span>FlowFetch 1.0.1</span></a>
+<a href="使用手册.html" aria-current="page">使用手册</a>
+<a href="功能对照与验证.html">功能验证</a>
+<a href="网站实测.html">网站实测</a>
+<a href="开源组件与许可.html">组件与许可</a></div></nav>
+<div class="layout">
+<aside><strong>本页目录</strong>
+<a href="#install">安装与启动</a>
+<a href="#first">两分钟试用</a>
+<a href="#links">链接、选项与直播</a>
+<a href="#list">主页、频道与合集</a>
+<a href="#speech">文案、原字幕与转写</a>
+<a href="#convert">视频、音频与图片转换</a>
+<a href="#edit">批量剪辑与水印</a>
+<a href="#extension">连接 Chrome 和 Edge</a>
+<a href="#merge">合并音视频和字幕</a>
+<a href="#tasks">任务与设置</a>
+<a href="#help">故障排查与卸载</a>
+</aside><main>
+<header><div class="kicker">FLOWFETCH &nbsp; / &nbsp; WINDOWS x64 &nbsp; · &nbsp; 开源版</div><h1>第一次使用拾流</h1>
+<p>把网页链接交给拾流，选择要保存的内容。已有本地素材时，可以直接转写、转换格式、剪辑或合并轨道。所有工具共用窗口底部的保存位置和左侧的任务中心。</p>
+<div class="links"><a href="#first">两分钟试用</a><a href="#extension">连接浏览器</a><a href="网站实测.html">查看哪些网站已测</a></div>
+</header>
+<section id="install">
+<h2>安装与启动</h2>
+<p><b>从源码开始。</b> 在 Windows 10 或 11 的 64 位电脑上准备 Python 3.11 x64。按项目根目录 README.md 中的步骤构建，得到 <code>.work\dist\FlowFetch</code> 程序目录。需要安装包时，运行构建脚本并省略 <code>-SkipInstaller</code>。</p>
+<p><b>想直接试用时</b>，打开构建输出目录中的 <code>FlowFetch</code> 文件夹，双击 <code>FlowFetch.exe</code>。请保留旁边的 <code>_internal</code>、<code>vendor</code>、<code>models</code>、<code>assets</code>、<code>docs</code> 和 <code>extension</code> 等内容。不要单独移动主程序，也不需要运行 <code>FlowFetchHost.exe</code>。</p>
+<p>两种版本已包含 FFmpeg、语音模型和运行环境。安装版与免安装版共用当前用户的拾流设置。两者都有时，请先退出正在运行的一份，再启动另一份。</p>
+<div class="note">程序目录约需 1 GB 空间，剪辑、合并和转写还会使用临时空间。处理大文件前，请同时检查系统临时目录和目标盘的可用空间。</div>
+</section>
+<section id="first">
+<h2>两分钟试用</h2>
+<div class="split"><div><p>打开“链接下载”首页，点<b>示例素材</b>。把“<a href="示例素材/双人对话.mp4">双人对话.mp4</a>”拖进“文案提取”，选 SenseVoice，勾选“区分说话人”，人数填 2，点<b>开始转写</b>。</p>
+<p>完成后用<a href="示例素材/对照文字.txt">对照文字</a>校对“拾流”两字，保存一份 SRT。再把原视频和<a href="示例素材/对照字幕.srt" download>对照字幕</a>送进“音视频合并”，输出 MKV。</p></div>
+<div><video preload="none" controls playsinline src="示例素材/双人对话.mp4"></video><p class="sub">约 24 秒 · 两种电脑合成语音 · 不含音乐</p></div></div>
+<p><b>体验下载</b>时，复制下面的 MDN 公共示例地址到“链接下载”，按 <kbd>Ctrl + Enter</kbd>，然后点“下载选中”。在任务中心双击完成项即可打开。</p>
+<p><code>https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4</code></p>
+<figure><a href="images/links.png"><img loading="lazy" src="images/links.png" alt="“链接下载”首页。示意目录可通过窗口底部的“更改”切换。"></a><figcaption>“链接下载”首页。示意目录可通过窗口底部的“更改”切换。</figcaption></figure>
+</section>
+<section id="links">
+<h2>链接、选项与直播</h2>
+<ol><li>在“链接下载”中粘贴网址或包含网址的分享文字。建议每行一条，一次最多 30 个不同的 HTTP 或 HTTPS 链接。提取按钮右侧的箭头提供“粘贴并提取”和从文本文件导入。</li>
+<li>先用<b>智能识别</b>。如果结果不合适，可改选网页媒体、视频列表、图集或直播。首页图标用于打开站点，不能代表该站的每种内容都能下载。</li>
+<li>在结果区按类型筛选并勾选，点“下载选中”。每行的“选项”可修改文件名，查看来源实际提供的格式、画质、音轨和字幕。向下箭头可单独保存这一行，更多菜单还可以复制链接或打开来源。</li>
+<li>点右上方的<b>自动下载</b>，可以分别开关视频、音频、图片和字幕。勾选视频及音频时，含声音的视频可能产生两个文件。自动选择图片可能另外保存封面。首次使用建议保持关闭。</li></ol>
+<p>在“资源选项”里点<b>预览图片</b>或<b>预览封面</b>，可以先检查内容和尺寸。点击后才请求预览图，关闭窗口后不保留预览文件。预览限制为 16 MB、5,000 万像素，动图只显示第一帧。</p>
+<p>来源提供分离的视频轨道时，可以在资源选项或批量选项中勾选“仅保存独立画面轨（无声）”。这适合准备自行配音的素材。没有独立画面轨时，请对自己已有的视频使用批量剪辑中的静音功能。</p>
+<div class="note"><b>直播要单独处理。</b> 选中直播的“选项”，可指定秒数或选手动停止。需要保留已录部分时，在任务中心点“停止并保存”。点“取消”会丢弃本次未完成的录制。自动下载、批量选项和链接转写不会主动开启无限时直播。若列表中有多个直播，请逐条设置。</div>
+<details><summary>查看资源列表与操作位置</summary><figure><a href="images/results.png"><img loading="lazy" src="images/results.png" alt="示例条目用于说明选项、筛选和勾选，实际条目取决于来源。"></a><figcaption>示例条目用于说明选项、筛选和勾选，实际条目取决于来源。</figcaption></figure></details>
+</section>
+<section id="list">
+<h2>主页、频道与合集</h2>
+<p>在“播放列表下载”粘贴一个作者主页、频道、播放列表或话题网址。先用前 30 项查看结果，再按需要改为前 100 项、500 项或全部条目。填写起始序号可以分段处理大列表。未展开的条目可以先点<b>选项</b>读取实际画质和字幕。</p>
+<p><b>批量选项</b>可输入 <code>1-3, 5, 8-12</code>。序号从当前筛选结果第一条开始。留空使用当前勾选，也可以只更新勾选。按需同时保存原始资源、单独音轨、配套字幕、封面或发布文案。</p>
+<p>在“设置 → 下载与命名”中开启按列表分目录和序号前缀，可保留列表顺序。部分动态主页只提供当前加载的一页，遇到这种情况可先在网页滚动，再用扩展的“作品”筛选。</p>
+</section>
+<section id="speech">
+<h2>文案、原字幕与转写</h2>
+<p><b>发布文案</b>是原作者写在网页上的描述。<b>原字幕</b>来自网站提供的字幕轨，可以在资源选项里选择语言和格式。<b>转写</b>从实际声音生成文字，有原声就能尝试，效果与语音清晰度有关。</p>
+<ol><li>在“文案提取”粘贴一条网址，点<b>从链接提取</b>。解析完成后，核对标题，再点<b>开始转写</b>。也可从“链接下载”的结果点“提取文案”，或直接添加本地音视频、导入原字幕。</li>
+<li>如果来源只开放试看，页面会显示<b>仅限试看</b>，按钮变为<b>转写试看片段</b>。生成的文案只包含可用片段，文件名带有“（试看）”。要转写整集，请选择你有权使用的完整本地音视频文件。</li>
+<li>普通话、英语、日语、韩语和粤语可先用 SenseVoice。其他语种或需要翻译成英语时，选择 Whisper。交替讲话时可勾选区分说话人，人数不确定时选自动。高级选项可调最长分段和检测阈值。</li>
+<li>完成后在文案列表切换文档。可修改起止时间、说话人和正文，插入或删除分段、搜索替换、简繁转换、复制或导出。结束时间应晚于开始时间。专名、数字和多人重叠发言请对照录音校对。</li>
+<li>勾选自动保存 SRT 会保留初稿。校对后请再次导出，可选 TXT、SRT、VTT、ASS、LRC 或 JSON。重名时生成新文件。未导出的编辑只保留在当前会话中。</li></ol>
+<div class="tip">语音识别和说话人区分使用随包模型，在本机处理。链接转写需要先访问媒体来源，取到的音频作临时处理。本地文件转写不需要上传素材。</div>
+<details><summary>查看校对页面</summary><figure><a href="images/doc.png"><img loading="lazy" src="images/doc.png" alt="文案编辑示例，表格中可分别调整时间、说话人和正文。"></a><figcaption>文案编辑示例，表格中可分别调整时间、说话人和正文。</figcaption></figure></details>
+</section>
+<section id="convert">
+<h2>视频、音频与图片转换</h2>
+<p>先切到相应类别，拖入一个或多个文件，选目标格式并调整质量，再开始转换。音频页也可接收视频，默认提取第一条音轨。普通格式转换保留主要画面和声音，若要选择多条音轨，请使用音视频合并。</p>
+<div class="table"><table><thead><tr><th>类别</th><th>可选输出</th></tr></thead><tbody>
+<tr><td>视频</td><td>MP4、MKV、MOV、WebM、AVI、MPEG、WMV、FLV、M4V、TS、GIF</td></tr>
+<tr><td>音频</td><td>MP3、AAC、WAV、FLAC、M4A、OGG、WMA、Opus、AIFF、AC3</td></tr>
+<tr><td>图片</td><td>JPG、PNG、WebP、GIF、BMP、TIFF、HEIF、AVIF、ICO</td></tr></tbody></table></div>
+<p>相机 RAW 可作为输入，实际支持取决于机型和 LibRaw 的解码能力。HEIF 支持读写。JPG 无法保留透明区域，透明部分填充为白色。需要透明水印时，建议用 PNG。</p>
+<details><summary>查看批量转换界面</summary><figure><a href="images/convert.png"><img loading="lazy" src="images/convert.png" alt="在不同转换类别下选择文件和输出格式。"></a><figcaption>在不同转换类别下选择文件和输出格式。</figcaption></figure></details>
+</section>
+<section id="edit">
+<h2>批量剪辑与水印</h2>
+<p>点击任一工具进入同一个编辑器，添加多个视频后可同时应用多项操作。先用“预览画面”检查一帧，再开始导出。预览用来检查构图、调色和位置，声音、转场和最终时长请播放成片核对。</p>
+<figure><a href="images/edit.png"><img loading="lazy" src="images/edit.png" alt="七个工具共用一组编辑参数，可在导出前组合使用。"></a><figcaption>七个工具共用一组编辑参数，可在导出前组合使用。</figcaption></figure>
+<ul><li><b>画面</b>支持水平镜像、原比例、16∶9、4∶3、1∶1、9∶16、3∶4、4∶5 和自定义宽高。按需求选择等比留边、居中裁切或拉伸填满。奇数尺寸会调整为偶数。</li>
+<li><b>滤镜与音频</b>可分别选择调色、静音或删除无声片段。删除无声会缩短视频，依赖有声音的输入和合适的检测阈值。</li>
+<li><b>片头片尾</b>可从两端裁去指定秒数，或前后拼接本地视频。裁剪总时长应小于原视频。</li>
+<li><b>元素</b>可选图片或视频作叠加层。试试<a href="示例素材/示例水印.png">示例水印</a>，可调相对大小、透明度、锚点和自定位置，点击预览画面定位。</li>
+<li><b>速度</b>支持 0.1 至 8 倍。视频和原声音轨同步变速。输出可选 MP4、MKV、MOV 或 WebM。</li></ul>
+</section>
+<section id="extension">
+<h2>连接 Chrome 和 Edge</h2>
+<p>扩展采用本地加载方式。需要 Chrome 或 Edge 的 Chromium 116 及以上版本。安装包可以注册本机通信，浏览器仍需手动加载扩展。免安装版请保持整个程序文件夹位置固定。</p>
+<ol><li>在拾流左侧点<b>浏览器插件</b>，选 Chrome 或 Edge。复制页面给出的地址，在对应浏览器地址栏打开 <code>chrome://extensions/</code> 或 <code>edge://extensions/</code>。</li>
+<li>打开开发者模式，点“加载已解压的扩展程序”或“加载解压缩的扩展”。选择拾流页面显示的 <code>extension</code> 文件夹。若使用单独的 ZIP，请先解压，选择直接含 <code>manifest.json</code> 的文件夹。两种方式选一种即可。</li>
+<li>回到拾流，点“连接桌面端”或“修复连接”。在浏览器固定拾流图标。刷新需要识别的网页并开始播放，点扩展图标检查连接状态。状态按钮可重新检测。</li></ol>
+<figure><a href="images/plugin.png"><img loading="lazy" src="images/plugin.png" alt="安装路径以你电脑上显示的文件夹为准。可在这一页导出 ZIP 或断开本机通信。"></a><figcaption>安装路径以你电脑上显示的文件夹为准。可在这一页导出 ZIP 或断开本机通信。</figcaption></figure>
+<div class="split"><div><p>在扩展中按类型筛选，输入关键词，按文件大小或格式排序。点击资源左侧缩略图可预览支持的内容。顶部按钮可切换到独立悬浮窗或侧边栏。</p>
+<p>勾选 1 至 30 项，点<b>发送到拾流</b>，或独立发送单条。也可右击网页中的链接、图片或播放器并选择拾流。桌面已有提取结果时，新任务先进入左侧浏览器收件箱。</p>
+<p>“提取网页链接”交给桌面解析当前网页。“作品”显示页面中已经加载的部分平台作品链接。长页面可以先滚动，再点刷新。</p></div><figure><a href="images/extension.png"><img loading="lazy" src="images/extension.png" alt="本地测试页的扩展示意，截图中的桌面连接尚未启用。"></a><figcaption>本地测试页的扩展示意，截图中的桌面连接尚未启用。</figcaption></figure></div>
+<p>预览单个普通视频、音频、图片或字幕直链时，可点<b>浏览器另存</b>。首次使用需授予可选的下载权限。允许后，浏览器按当前站点的正常会话规则发起请求，提示选择位置。结果请在浏览器下载记录中查看。这条路径不进入桌面任务队列。拒绝授权仍能发送到拾流。作品页面、M3U8、DASH 和受保护内容请勿使用此方式。</p>
+<div class="note">为识别媒体，扩展需访问普通 HTTP 和 HTTPS 网页中的资源地址及响应类型。每个标签页在浏览器会话内最多保留 220 个候选地址。仅在点击发送或右键提取时传递所选链接、名称、类型和来源域名。不会读取或传递浏览器 Cookie、账号密码。链接本身可能带临时参数，请勿分享给他人。</div>
+</section>
+<section id="merge">
+<h2>合并音视频和字幕</h2>
+<ol><li>拖入一个主视频，以及需要的音频或字幕文件。等待轨道识别完毕。若添加了多个视频文件，只指定一条主画面。</li>
+<li>取消勾选或移除多余音轨、字幕，按需要调整语言标记。默认优先复制兼容轨道，需要统一编码时可以选择重新编码。</li>
+<li>输出 MKV、MP4、MOV 或 WebM。保留多音轨和字幕推荐 MKV。输出后在播放器中切换音轨、字幕，复核同步情况。</li></ol>
+<p>TXT 没有原始时间轴，导入合并时会按非空行均分视频时长。要准确对齐语音，请用校对过的 SRT 或 VTT。多条音轨可分别切换播放，若要在前后拼接不同片段，请使用批量剪辑中的片头片尾。</p>
+<details><summary>查看轨道界面</summary><figure><a href="images/merge.png"><img loading="lazy" src="images/merge.png" alt="添加后可逐条选择轨道，移除选项不会删除源文件。"></a><figcaption>添加后可逐条选择轨道，移除选项不会删除源文件。</figcaption></figure></details>
+</section>
+<section id="tasks">
+<h2>任务与设置</h2>
+<p>“任务中心”可以搜索、筛选、查看详情、打开成品、定位文件、单独重试失败任务。普通直链和支持的下载任务可暂停、继续，直播请用“停止并保存”。已完成记录跨重启保存最近 200 条，清理记录不会删除成品。退出时未完成任务会取消，重启后如需继续请重新提取。</p>
+<details><summary>查看任务状态示例</summary><figure><a href="images/active.png"><img loading="lazy" src="images/active.png" alt="任务中心的状态示例。是否可暂停或停止保存取决于任务类型。"></a><figcaption>任务中心的状态示例。是否可暂停或停止保存取决于任务类型。</figcaption></figure></details>
+<p><b>设置 → 常规</b>可选择跟随系统、简体中文或 English，保存后重启生效。画质有 240p、360p、480p、720p、1080p、2K、4K、8K 八档。优先选来源提供且不超过该档的画质，无匹配时按可用格式回退。指定格式优先。并行下载可设 1 至 32 项，单任务限速适用于普通直链和常规 yt-dlp 下载。</p>
+<p><b>下载与命名</b>可以设置 16 至 220 字符的文件名上限、子目录和编号。受 Windows 路径长度影响，标题可能进一步缩短。修改 MD5 选项只在支持的容器中写入不同的备注，图片、字幕和部分原始格式不写入。已有文件不会被覆盖。</p>
+<p><b>网络</b>可设系统、直连或自定义代理。代理支持 HTTP、HTTPS、SOCKS5、SOCKS5H，不在地址中填写账号密码。分段流的 FFmpeg 输入请用 HTTP 代理或直连。测试连接只核对指定地址的 HTTP 响应。</p>
+<div class="table"><table><thead><tr><th>快捷键</th><th>用途</th></tr></thead><tbody>
+<tr><td><kbd>Ctrl + Enter</kbd></td><td>在网址输入框中开始提取</td></tr>
+<tr><td><kbd>Ctrl + O</kbd></td><td>打开当前保存位置</td></tr>
+<tr><td><kbd>Ctrl + J</kbd></td><td>任务中心</td></tr>
+<tr><td><kbd>Ctrl + ,</kbd></td><td>设置</td></tr>
+<tr><td><kbd>Ctrl + B</kbd></td><td>收起或展开侧栏</td></tr>
+<tr><td><kbd>F1</kbd></td><td>打开本手册</td></tr></tbody></table></div>
+</section>
+<section id="help">
+<h2>故障排查与卸载</h2>
+<p><b>网页能播放，桌面无法保存</b>时，检查是否需要登录、授权、地区权限或有效的新链接。播放后在扩展里查看已加载的普通媒体。只支持可直接访问、允许保存的资源，遇到 DRM、加密清单、过期地址或仅供浏览器内部使用的对象时，请使用网站允许的离线方式。</p>
+<p><b>找不到扩展或连接失败</b>时，核对浏览器是否载入了正确的目录。重新连接桌面端，重新加载扩展，再刷新目标页。移动了免安装版后请重新加载新路径。公司或学校的浏览器策略可能禁止本地扩展。</p>
+<p><b>导出失败</b>时，先试较短的本地目录、检查空间和写入权限，核对文件能否正常播放。合并轨道不兼容时可改用 MKV 或重新编码。转写遇到纯静音、无音轨或严重背景噪声时可能无结果。</p>
+<p><b>需要诊断信息</b>时，在“设置 → 关于”查看版本，或把诊断 JSON 导出到本地。诊断仅列出系统、组件版本、模型大小、连接状态和任务计数，不含媒体网址、文件名或账号。</p>
+<p>设置与最近成品记录位于 <code>%LOCALAPPDATA%\FlowFetch</code>。收件箱交接文件会在读取后清理，超过 24 小时的旧交接文件在下次检查时丢弃。默认保存目录为用户下载文件夹下的“拾流下载”，以窗口底部为准。</p>
+<p>卸载前先结束录制，保存校对稿并退出。安装版可在 Windows 已安装的应用中卸载。免安装版先在插件页断开连接，再移除程序文件夹。两者都请在浏览器扩展管理页手动移除已加载的插件。请单独保留自己下载和编辑的文件。</p>
+<div class="links"><a href="网站实测.html">逐站核验记录</a><a href="功能对照与验证.html">对照功能和限制</a><a href="开源组件与许可.html">组件与许可</a></div>
+</section>
+<footer><span>拾流 FlowFetch 1.0.1 &nbsp; · &nbsp; 本地帮助</span><a href="#top">回到顶部 ↑</a></footer>
+</main></div></body></html>

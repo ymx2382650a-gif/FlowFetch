@@ -1,0 +1,58 @@
+[
+  {
+    "sample": "哔哩哔哩 · 合集 P19",
+    "url": "https://www.bilibili.com/video/BV1VY411d7mc?p=19",
+    "kind": "video",
+    "title": "Elephants Dream",
+    "attribution": "Elephants Dream · Orange Open Movie Project · Blender Foundation / Netherlands Media Art Institute · CC BY 2.5 · 仅画面",
+    "license_source": "https://orange.blender.org/press/",
+    "ok": true,
+    "group": "Blender开源动画电影合集",
+    "count": 20,
+    "available": [
+      360,
+      480,
+      720
+    ],
+    "selected": 360,
+    "variant": "30016",
+    "size": 28640294,
+    "elapsed": 15.766,
+    "download_seconds": 13.875,
+    "effective_kib_per_sec": 2015.8,
+    "width": 640,
+    "height": 360,
+    "duration": 653.791,
+    "video": 1,
+    "audio": 0,
+    "sha256": "6f90956ef84c2a4ff4beae21eb273c7e9454f6ff99365e8629cf54a655a1c184"
+  },
+  {
+    "sample": "哔哩哔哩 · 合集 P20",
+    "url": "https://www.bilibili.com/video/BV1VY411d7mc?p=20",
+    "kind": "video",
+    "title": "Big Buck Bunny",
+    "attribution": "Big Buck Bunny · Blender Foundation · CC BY 3.0 · 仅画面",
+    "license_source": "https://peach.blender.org/about/",
+    "ok": true,
+    "group": "Blender开源动画电影合集",
+    "count": 20,
+    "available": [
+      360,
+      480,
+      720
+    ],
+    "selected": 480,
+    "variant": "30032",
+    "size": 43687302,
+    "elapsed": 28.75,
+    "download_seconds": 27.657,
+    "effective_kib_per_sec": 1542.6,
+    "width": 852,
+    "height": 480,
+    "duration": 596.416,
+    "video": 1,
+    "audio": 0,
+    "sha256": "9889a9e36933259ce3dde4dd1f9162808a9dbaaf8d27e8da9b715d5fd77110dc"
+  }
+]

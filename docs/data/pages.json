@@ -1,0 +1,59 @@
+[
+  {
+    "sample": "Flickr · AS11-40-5903",
+    "url": "https://www.flickr.com/photos/projectapolloarchive/22078734751/",
+    "attribution": "Project Apollo Archive · Public Domain",
+    "ok": true,
+    "found": 1,
+    "kind": "image",
+    "engine": "direct",
+    "size": 228181,
+    "elapsed": 11.031,
+    "download_seconds": 2.437,
+    "effective_kib_per_sec": 91.4,
+    "sha256": "9e9c483234cc4f1463f4c848ac6fe5ff36b55ff72d20d9e7c98f1a8fda7bd52b",
+    "width": 979,
+    "height": 1023
+  },
+  {
+    "sample": "Flickr · Small White Flowers",
+    "url": "https://www.flickr.com/photos/image-catalog/17770108413/",
+    "attribution": "Image Catalog · CC0",
+    "ok": true,
+    "found": 1,
+    "kind": "image",
+    "engine": "direct",
+    "size": 199032,
+    "elapsed": 10.641,
+    "download_seconds": 1.891,
+    "effective_kib_per_sec": 102.8,
+    "sha256": "765db43832b7d8b68e4470d5ebc97cc2a7996cbcd248b525e899e898e55dbc47",
+    "width": 1024,
+    "height": 768
+  },
+  {
+    "sample": "Wikimedia Commons · Bounce-ball",
+    "url": "https://commons.wikimedia.org/wiki/File:Bounce-ball.webm",
+    "attribution": "Thecd3m · CC BY-SA 4.0",
+    "ok": true,
+    "found": 1,
+    "kind": "video",
+    "engine": "direct",
+    "size": 39243,
+    "elapsed": 2.266,
+    "download_seconds": 1.188,
+    "effective_kib_per_sec": 32.3,
+    "sha256": "b5349c4871b9c52d09231e906a7ee94ca6beb3d5602cba490ba78d5beede66db",
+    "width": 960,
+    "height": 540,
+    "duration": 3.167,
+    "audio": 0,
+    "video": 1,
+    "available": [
+      240,
+      360,
+      480,
+      540
+    ]
+  }
+]

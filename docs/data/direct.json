@@ -1,0 +1,63 @@
+[
+  {
+    "sample": "cc0-videos/flower.mp4",
+    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "ok": true,
+    "size": 1128375,
+    "kind": "video",
+    "elapsed": 8.469,
+    "download_seconds": 7.765,
+    "effective_kib_per_sec": 141.9,
+    "sha256": "0cd83d944a6ca7822b4a8306cecc60a36e859b041f6702c6a1ad9ead78924451",
+    "duration": 5.055,
+    "width": 960,
+    "height": 540,
+    "video": 1,
+    "audio": 1
+  },
+  {
+    "sample": "cc0-videos/flower.webm",
+    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm",
+    "ok": true,
+    "size": 554058,
+    "kind": "video",
+    "elapsed": 2.766,
+    "download_seconds": 2.219,
+    "effective_kib_per_sec": 243.8,
+    "sha256": "c6f8a348953395598a9a73b9bab1676436410797bce9f398f4be1531d6e76dda",
+    "duration": 5.059,
+    "width": 960,
+    "height": 540,
+    "video": 1,
+    "audio": 1
+  },
+  {
+    "sample": "cc0-audio/t-rex-roar.mp3",
+    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3",
+    "ok": true,
+    "size": 39868,
+    "kind": "audio",
+    "elapsed": 1.938,
+    "download_seconds": 1.297,
+    "effective_kib_per_sec": 30.0,
+    "sha256": "41191d0727073bf848bcc8f0bd851d71a0b0058e901abb1c1b236ad327bda52e",
+    "duration": 2.074218,
+    "width": 0,
+    "height": 0,
+    "video": 0,
+    "audio": 1
+  },
+  {
+    "sample": "cc0-images/grapefruit-slice-332-332.jpg",
+    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg",
+    "ok": true,
+    "size": 18122,
+    "kind": "image",
+    "elapsed": 1.546,
+    "download_seconds": 0.75,
+    "effective_kib_per_sec": 23.6,
+    "sha256": "d67ab36d79bb8103c204c40a9ba0559238b03c7a7f1d7e85b7f98636c4c8ae52",
+    "width": 332,
+    "height": 332
+  }
+]

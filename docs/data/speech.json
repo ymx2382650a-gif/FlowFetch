@@ -1,0 +1,62 @@
+{
+  "sense": {
+    "scores": {
+      "zh": {
+        "total": 40,
+        "errors": 2,
+        "error_rate_pct": 5.0
+      },
+      "en": {
+        "total": 18,
+        "errors": 0,
+        "error_rate_pct": 0.0
+      }
+    },
+    "cues": 5,
+    "speakers": [
+      "说话人 1",
+      "说话人 2",
+      "说话人 1",
+      "说话人 2",
+      "说话人 2"
+    ],
+    "timestamps_ok": true,
+    "text": [
+      "欢迎使用石榴。今天我们介绍如何在电脑上处理视频。",
+      "First, open the file and select the video format.",
+      "请在下方选择保存位置，然后点击开始转换。",
+      "The new file is ready.",
+      "Thank you for listening."
+    ]
+  },
+  "whisper": {
+    "scores": {
+      "zh": {
+        "total": 40,
+        "errors": 3,
+        "error_rate_pct": 7.5
+      },
+      "en": {
+        "total": 18,
+        "errors": 0,
+        "error_rate_pct": 0.0
+      }
+    },
+    "cues": 5,
+    "speakers": [
+      "说话人 1",
+      "说话人 2",
+      "说话人 1",
+      "说话人 2",
+      "说话人 2"
+    ],
+    "timestamps_ok": true,
+    "text": [
+      "欢迎使用石榴,今天我们介绍如何在电脑上处理视频。",
+      "First, open the file and select the video format.",
+      "在下方選擇保存位置然後點擊開始轉換",
+      "The new file is ready.",
+      "Thank you for listening."
+    ]
+  }
+}

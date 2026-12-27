@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "拾流 · 网页媒体助手",
+  "description": "识别当前网页的音视频、图片与直播，在本地预览，选中后发送给拾流桌面端。",
+  "version": "1.0.0",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA01RnqdcDAUYyiGvc4rWeavnNPl+jTebVqGQJfuDdG0Qti8G547vZqwdAFbvlQRT3ep2hl7Qe92Kgcm8llK8cHGh5TK21CTqoHU+bo1hX/9z+t3Sm0QbU/7Bkg3BlDwE3D7OgvmcrP0jS8KDHhP9Iog6il4SkAk1sYAbXQbAUSjCBIKsk0Jl01IvqVd3fHnhAoUQE0GmnCAa4q4LCzCn1CkBLolQqkGBvcfhIM1JlWPHUgCdZbXUZkI1JKE7deBS4qcTn2DPN+MCGWZOsDU7YDG0TtrCM+DSMcvO7l7ydBU6W8jWPt9QEYnKZrzJAEyZT/+kz27Ve4TgXXPccq/PZTwIDAQAB",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "nativeMessaging",
+    "webRequest",
+    "contextMenus"
+  ],
+  "optional_permissions": ["downloads"],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "panel.html",
+    "default_title": "拾流 · 查看页面资源",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html?side"
+  }
+}

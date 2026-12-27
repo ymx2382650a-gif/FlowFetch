@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>组件来源和许可 · 拾流</title><link rel="icon" href="images/flow.png"><link rel="stylesheet" href="guide.css"></head>
+<body id="top"><nav><div><a class="brand" href="使用手册.html"><img src="images/flow.png" alt="">拾流 <span>FlowFetch 1.0.1</span></a>
+<a href="使用手册.html">使用手册</a>
+<a href="功能对照与验证.html">功能验证</a>
+<a href="网站实测.html">网站实测</a>
+<a href="开源组件与许可.html" aria-current="page">组件与许可</a></div></nav>
+<div class="layout">
+<aside><strong>本页目录</strong>
+<a href="#software">主要组件</a>
+<a href="#models">语音模型与作者</a>
+<a href="#sources">二进制和扩展来源</a>
+<a href="#scope">开源范围</a>
+</aside><main>
+<header><div class="kicker">FLOWFETCH &nbsp; / &nbsp; WINDOWS x64 &nbsp; · &nbsp; 开源版</div><h1>组件来源和许可</h1>
+<p>拾流的原创代码按 MIT 许可开放。下列第三方素材、模型与程序各自保留上游许可。网站标识只用于识别对应入口，项目与所列网站无隶属关系。</p>
+<div class="links"><a href="../vendor/licenses/">查看随附声明</a><a href="../requirements.lock">Python 精确版本</a></div>
+</header>
+<section id="software">
+<h2>主要组件</h2>
+<div class="table"><table class="wide"><thead><tr><th>组件与上游</th><th>本次版本</th><th>用途</th><th>上游许可标识</th></tr></thead><tbody>
+<tr><td><a href="https://www.python.org/downloads/release/python-3119/" rel="noreferrer" target="_blank">CPython</a></td><td>3.11.9 x64</td><td>桌面运行环境</td><td>PSF</td></tr>
+<tr><td><a href="https://doc.qt.io/qtforpython-6/" rel="noreferrer" target="_blank">PySide6 Essentials / Shiboken6</a></td><td>6.10.3</td><td>Qt 桌面 UI，动态链接</td><td>LGPL 3.0，另附 Qt 许可文本</td></tr>
+<tr><td><a href="https://github.com/yt-dlp/yt-dlp" rel="noreferrer" target="_blank">yt-dlp</a></td><td>2026.12.12</td><td>网页和列表提取</td><td>Unlicense</td></tr>
+<tr><td><a href="https://github.com/yt-dlp/ejs" rel="noreferrer" target="_blank">yt-dlp-ejs</a></td><td>0.9.0</td><td>配套的本地脚本组件</td><td>Unlicense、MIT、ISC</td></tr>
+<tr><td><a href="https://github.com/mikf/gallery-dl" rel="noreferrer" target="_blank">gallery-dl</a></td><td>1.32.23</td><td>图集与图片来源</td><td>GPL-2.0-only</td></tr>
+<tr><td><a href="https://github.com/streamlink/streamlink" rel="noreferrer" target="_blank">Streamlink</a></td><td>8.6.3</td><td>直播源识别</td><td>BSD-2-Clause</td></tr>
+<tr><td><a href="https://www.gyan.dev/ffmpeg/builds/" rel="noreferrer" target="_blank">FFmpeg / FFprobe</a></td><td>8.1.1 essentials</td><td>独立程序，转码、合并和校验</td><td>Gyan 构建标明 GPL v3</td></tr>
+<tr><td><a href="https://nodejs.org/dist/v24.15.0/" rel="noreferrer" target="_blank">Node.js</a></td><td>24.15.0</td><td>本地 JavaScript 运行环境</td><td>MIT 及第三方声明</td></tr>
+<tr><td><a href="https://github.com/python-pillow/Pillow" rel="noreferrer" target="_blank">Pillow</a></td><td>13.0.0</td><td>图像转换</td><td>MIT-CMU</td></tr>
+<tr><td><a href="https://github.com/bigcat88/pillow_heif" rel="noreferrer" target="_blank">pillow-heif</a></td><td>1.9.0</td><td>HEIF 等</td><td>BSD-3-Clause，libheif 另计</td></tr>
+<tr><td><a href="https://github.com/letmaik/rawpy" rel="noreferrer" target="_blank">rawpy</a></td><td>0.28.0</td><td>相机 RAW 输入</td><td>MIT，另附 LibRaw 许可</td></tr>
+<tr><td><a href="https://github.com/k2-fsa/sherpa-onnx" rel="noreferrer" target="_blank">sherpa-onnx / core</a></td><td>2.0.4</td><td>本地识别与说话人区分</td><td>Apache 2.0，ONNX Runtime 另附 MIT 及通知</td></tr>
+<tr><td><a href="https://numpy.org/" rel="noreferrer" target="_blank">NumPy</a></td><td>2.4.6</td><td>音频信号和数组</td><td>BSD-3-Clause 等</td></tr>
+<tr><td><a href="https://pypi.org/project/opencc-python-reimplemented/0.1.7/" rel="noreferrer" target="_blank">OpenCC Python Reimplemented</a></td><td>0.1.7</td><td>简繁转换</td><td>Apache 2.0</td></tr>
+<tr><td><a href="https://github.com/video-dev/hls.js" rel="noreferrer" target="_blank">hls.js light</a></td><td>1.7.5</td><td>扩展内 HLS 预览</td><td>Apache 2.0</td></tr>
+<tr><td><a href="https://github.com/Dash-Industry-Forum/dash.js" rel="noreferrer" target="_blank">dash.js mediaplayer</a></td><td>5.3.0</td><td>扩展内 DASH 预览</td><td>BSD，附通知</td></tr>
+<tr><td><a href="https://github.com/lucide-icons/lucide" rel="noreferrer" target="_blank">Lucide</a></td><td>1.96.0</td><td>界面图标</td><td>ISC，含继承声明</td></tr>
+<tr><td><a href="https://github.com/simple-icons/simple-icons" rel="noreferrer" target="_blank">Simple Icons</a></td><td>16.41.0</td><td>网站标识</td><td>CC0，另附品牌免责声明</td></tr>
+<tr><td><a href="https://pyinstaller.org/" rel="noreferrer" target="_blank">PyInstaller</a></td><td>6.22.3</td><td>冻结程序</td><td>GPL v2 或更高版本，附打包例外</td></tr>
+<tr><td><a href="https://nsis.sourceforge.io/" rel="noreferrer" target="_blank">NSIS</a></td><td>3.11</td><td>用户级安装程序</td><td>NSIS 分组件条款</td></tr></tbody></table></div>
+<p>此表用于定位组件，不替代完整许可。程序目录的 <code>vendor/licenses/python-packages</code> 提供包版本与许可清单、Python 授权和各包附带的声明文本。构建依赖及测试工具的版本另见 <code>requirements.lock</code>。第三方库、二进制工具、模型及图标各自沿用上游条款。</p>
+</section>
+<section id="models">
+<h2>语音模型与作者</h2>
+<p><b>SenseVoiceSmall</b> 来自 Alibaba Group 的 <a href="https://huggingface.co/FunAudioLLM/SenseVoiceSmall">FunAudioLLM / FunASR</a>，使用 sherpa-onnx 发布的中英日韩粤 INT8 转换版（2024-07-17）。保留原模型名称和作者声明。权重随附 <a href="../vendor/licenses/FunASR-MODEL_LICENSE.txt">FunASR Model Open Source License Agreement v1.1</a>，版权归 Alibaba Group。模型条款与推理运行库分别列示。</p>
+<p><b>Whisper base</b> 来自 <a href="https://github.com/openai/whisper">OpenAI Whisper</a>，MIT。使用 <a href="https://huggingface.co/csukuangfj/sherpa-onnx-whisper-base">csukuangfj 发布的 ONNX INT8 编码器、解码器和词表</a>。</p>
+<p><b>Silero VAD</b> 来自 <a href="https://github.com/snakers4/silero-vad">Silero Team</a>，MIT。语音活动检测用于寻找人声和停顿。</p>
+<p><b>pyannote segmentation 3.0</b> 来自 <a href="https://huggingface.co/pyannote/segmentation-3.0">pyannote</a>，使用 sherpa-onnx 发布的转换文件，附 CNRS 的 MIT 文本。<b>3D-Speaker ERes2Net</b> 来自 <a href="https://github.com/modelscope/3D-Speaker">ModelScope / 3D-Speaker</a>，采用中文 16 kHz 说话人嵌入模型。上游项目附 Apache 2.0 声明。二者用于区分录音中的不同声音，不关联人员身份。</p>
+<p>具体 ONNX 资源路径记录在源码的 <code>scripts/prepare.py</code> 中，来源归档和最终文件的 SHA-256 见 <code>scripts/sources.lock.json</code> 及 <code>scripts/inputs.lock.json</code>。相关发布见 <a href="https://github.com/k2-fsa/sherpa-onnx/releases">k2-fsa / sherpa-onnx</a>。</p>
+</section>
+<section id="sources">
+<h2>二进制和扩展来源</h2>
+<p>FFmpeg 和 FFprobe 使用 Gyan 的 Windows essentials 版本。可查看 <a href="../vendor/licenses/FFmpeg-build.txt">编译选项</a>、<a href="https://github.com/FFmpeg/FFmpeg/commit/239f2c733d">对应 FFmpeg 源码提交</a>和 <a href="../vendor/licenses/FFmpeg.txt">随附许可</a>。</p>
+<p>Qt 的运行库保留为可单独替换的动态库。对应源码及构建信息可在 <a href="https://download.qt.io/archive/qt/6.10/6.10.3/">Qt 6.10.3 归档</a>、<a href="https://code.qt.io/cgit/pyside/pyside-setup.git/">Qt for Python 源码</a>与 <a href="https://doc.qt.io/qt-6/licensing.html">Qt 许可说明</a>查看。详见本地 <a href="../vendor/licenses/Qt-LGPL-3.0.txt">LGPL 3.0</a> 和 <a href="../vendor/licenses/Qt-GPL-3.0.txt">GPL 3.0</a>。</p>
+<p>原生消息按浏览器文档实现。参阅 <a href="https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging?hl=zh-cn">Chrome Native Messaging</a> 和 <a href="https://learn.microsoft.com/zh-cn/microsoft-edge/extensions/developer-guide/native-messaging">Edge Native Messaging</a>。扩展播放器资源随 ZIP 保存在 <code>players</code> 中。扩展预览不需要远程脚本。</p>
+<p>本机双人示例为自写对话，使用 Windows 的 Microsoft Huihui Desktop 和 Microsoft Zira Desktop 系统语音合成，搭配程序绘制的动态波形及拾流标识。没有将语音引擎打包。</p>
+</section>
+<section id="scope">
+<h2>开源范围</h2>
+<p>项目原创源码和文档适用 <a href="../LICENSE">MIT 许可</a>。<a href="../THIRD_PARTY.md">第三方声明</a>列出仓库附带的资源和构建时另行下载的依赖。重新分发完整程序前，请逐项核对所用版本的许可、来源声明与模型条款。</p>
+</section>
+<footer><span>拾流 FlowFetch 1.0.1 &nbsp; · &nbsp; 本地帮助</span><a href="#top">回到顶部 ↑</a></footer>
+</main></div></body></html>

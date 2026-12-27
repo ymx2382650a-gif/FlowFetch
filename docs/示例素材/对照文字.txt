@@ -1,0 +1,5 @@
+[00:00:00] 说话人 1：欢迎使用拾流，今天我们介绍如何在电脑上处理视频。
+[00:00:07] 说话人 2：First, open the file and select the video format.
+[00:00:12] 说话人 1：请在下方选择保存位置，然后点击开始转换。
+[00:00:18] 说话人 2：The new file is ready.
+[00:00:20] 说话人 2：Thank you for listening.

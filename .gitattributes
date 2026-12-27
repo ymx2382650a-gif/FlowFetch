@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.mp4 binary
+*.jpg binary
+*.webp binary
+*.svg text
+extension/players/** -text
+vendor/licenses/** -text

@@ -1,0 +1,348 @@
+[
+  {
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com/video/BV1nK4y1Q7NK/",
+    "handler": "BiliBili",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      360,
+      480,
+      720
+    ]
+  },
+  {
+    "name": "抖音",
+    "url": "https://www.douyin.com/video/7494578413089459493",
+    "handler": "Douyin",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "小红书",
+    "url": "https://www.xiaohongshu.com/explore/6411cf99000000001300b6d9",
+    "handler": "XiaoHongShu",
+    "media": 0,
+    "images": 0,
+    "error": "链接不存在或已失效，请更新网址"
+  },
+  {
+    "name": "微博",
+    "url": "https://weibo.com/7827771738/N4xlMvjhI",
+    "handler": "Weibo",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      180,
+      720,
+      1080
+    ]
+  },
+  {
+    "name": "快手作品",
+    "url": "https://www.kuaishou.com/short-video/3x738e29pqt8k4w",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源"
+  },
+  {
+    "name": "快手第二条",
+    "url": "https://www.kuaishou.com/short-video/3x2cvn2u7fq8k8s",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源"
+  },
+  {
+    "name": "哔哩哔哩分P列表",
+    "url": "https://www.bilibili.com/video/BV1bK411W797",
+    "handler": "BiliBili",
+    "media": 4,
+    "images": 0,
+    "error": "",
+    "listing": 4,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "listing"
+    ],
+    "available": []
+  },
+  {
+    "name": "哔哩哔哩主页",
+    "url": "https://space.bilibili.com/2/video",
+    "handler": "BilibiliSpaceVideo",
+    "media": 4,
+    "images": 0,
+    "error": "",
+    "listing": 4,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "listing"
+    ],
+    "available": []
+  },
+  {
+    "name": "抖音短片",
+    "url": "https://www.douyin.com/video/6967592866732920044",
+    "handler": "Douyin",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "小红书笔记",
+    "url": "https://www.xiaohongshu.com/discovery/item/674051740000000007027a15",
+    "handler": "XiaoHongShu",
+    "media": 0,
+    "images": 0,
+    "error": "链接不存在或已失效，请更新网址"
+  },
+  {
+    "name": "微信视频号入口",
+    "url": "https://channels.weixin.qq.com/",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源"
+  },
+  {
+    "name": "抖音校园短链",
+    "url": "https://v.douyin.com/NnVrRmaJ99M/",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "抖音第二条短链",
+    "url": "https://v.douyin.com/4xPoAszc8NI/",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "快手校园短链",
+    "url": "https://v.kuaishou.com/uIKi47",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源"
+  },
+  {
+    "name": "小红书分享短链",
+    "url": "https://xhslink.com/o/1WiQ1QI6Uc0",
+    "handler": "通用网页",
+    "media": 0,
+    "images": 0,
+    "error": "链接不存在或已失效，请更新网址"
+  },
+  {
+    "name": "YouTube",
+    "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw",
+    "handler": "youtube",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "YouTube 第二条",
+    "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+    "handler": "youtube",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "YouTube 频道",
+    "url": "https://www.youtube.com/@NASA/videos",
+    "handler": "youtube:tab",
+    "media": 4,
+    "images": 0,
+    "error": "",
+    "listing": 4,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "listing"
+    ],
+    "available": []
+  },
+  {
+    "name": "YouTube 列表",
+    "url": "https://www.youtube.com/playlist?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs",
+    "handler": "youtube:tab",
+    "media": 4,
+    "images": 0,
+    "error": "",
+    "listing": 4,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "listing"
+    ],
+    "available": []
+  },
+  {
+    "name": "TikTok",
+    "url": "https://www.tiktok.com/@leenabhushan/video/6748451240264420610",
+    "handler": "TikTok",
+    "media": 0,
+    "images": 0,
+    "error": "当前网络或地区无法访问该来源，请在来源网站检查可用性"
+  },
+  {
+    "name": "Instagram",
+    "url": "https://www.instagram.com/reel/Chunk8-jurw/",
+    "handler": "Instagram",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      840,
+      1280
+    ]
+  },
+  {
+    "name": "X",
+    "url": "https://x.com/BTNBrentYarina/status/705235433198714880",
+    "handler": "twitter",
+    "media": 0,
+    "images": 0,
+    "error": "无法建立安全连接，请检查系统时间和网络代理"
+  },
+  {
+    "name": "X 第二条",
+    "url": "https://x.com/LisPower1/status/1001551623938805763",
+    "handler": "twitter",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 1,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      180,
+      360
+    ]
+  },
+  {
+    "name": "Facebook 新闻",
+    "url": "https://www.facebook.com/cnn/videos/10155529876156509/",
+    "handler": "facebook",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      360,
+      540,
+      720,
+      1080
+    ]
+  },
+  {
+    "name": "Vimeo 样例",
+    "url": "https://vimeo.com/76979871",
+    "handler": "vimeo",
+    "media": 1,
+    "images": 1,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 4,
+    "live": 0,
+    "engines": [
+      "direct",
+      "yt"
+    ],
+    "available": [
+      270,
+      360,
+      540,
+      720
+    ]
+  },
+  {
+    "name": "Facebook",
+    "url": "https://www.facebook.com/video.php?v=637842556329505",
+    "handler": "facebook",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "Vimeo",
+    "url": "https://vimeo.com/56015672",
+    "handler": "vimeo",
+    "media": 0,
+    "images": 0,
+    "error": "来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源"
+  },
+  {
+    "name": "Twitch",
+    "url": "https://www.twitch.tv/videos/6528877",
+    "handler": "twitch:vod",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "yt"
+    ],
+    "available": [
+      226,
+      360,
+      480,
+      720
+    ]
+  },
+  {
+    "name": "MDN 公共样片",
+    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "handler": "通用网页",
+    "media": 1,
+    "images": 0,
+    "error": "",
+    "listing": 0,
+    "subtitle_languages": 0,
+    "live": 0,
+    "engines": [
+      "direct"
+    ],
+    "available": []
+  }
+]

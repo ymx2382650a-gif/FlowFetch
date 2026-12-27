@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>哪些网站实际保存成功了 · 拾流</title><link rel="icon" href="images/flow.png"><link rel="stylesheet" href="guide.css"></head>
+<body id="top"><nav><div><a class="brand" href="使用手册.html"><img src="images/flow.png" alt="">拾流 <span>FlowFetch 1.0.1</span></a>
+<a href="使用手册.html">使用手册</a>
+<a href="功能对照与验证.html">功能验证</a>
+<a href="网站实测.html" aria-current="page">网站实测</a>
+<a href="开源组件与许可.html">组件与许可</a></div></nav>
+<div class="layout">
+<aside><strong>本页目录</strong>
+<a href="#files">外网文件实测</a>
+<a href="#matrix">平台与场景对照</a>
+<a href="#cn">国内平台的 15 个入口</a>
+<a href="#world">海外平台及直链的 14 个入口</a>
+<a href="#limits">使用范围与替代操作</a>
+<a href="#records">原始记录与来源</a>
+</aside><main>
+<header><div class="kicker">FLOWFETCH &nbsp; / &nbsp; WINDOWS x64 &nbsp; · &nbsp; 开源版</div><h1>哪些网站实际保存成功了</h1>
+<p>2026 年 12 月 26 日 UTC 在本机当前网络下验证。全程使用公开网址，没有导入账号、登录状态或浏览器 Cookie。点击样本名可查看原始页面或直链，重新访问时结果可能变化。</p>
+<div class="stats"><div><b>10 个</b>外网文件保存并解码</div><div><b>29 条</b>公开网址解析抽查</div><div><b>13 个</b>优先核查的国内外平台</div></div>
+<div class="note">“识别”说明读到了资源信息。“仅列表”说明读到了作品标题或链接。只有完成保存、核对内容并通过解码的样本才计为“通过”。同一平台的成功情况不能推及其他链接。此处按文件计数，包含同一开放影片的不同来源版本。</div>
+</header>
+<section id="files">
+<h2>外网文件实测</h2>
+<p>下列 10 个文件均已保存在测试目录中。音视频经 FFprobe 检查轨道，再由 FFmpeg 全片解码，图片经过像素解码。成品包只附自制练习样片和测试记录。</p>
+<div class="table"><table class="wide"><thead><tr><th>来源样本</th><th>解码结果</th><th>实际字节数</th><th>保存用时与速度</th></tr></thead><tbody>
+<tr><td><a href="https://www.bilibili.com/video/BV1Zs411o7Ee/" target="_blank" rel="noopener noreferrer">哔哩哔哩 · BV1Zs411o7Ee</a></td><td>640 × 360 · 仅画面<br>596.624 秒</td><td>26,242,968 B</td><td>13.42 秒<br>1909.4 KiB/s</td></tr>
+<tr><td><a href="https://www.bilibili.com/video/BV1VY411d7mc?p=19" target="_blank" rel="noopener noreferrer">哔哩哔哩 · 合集 P19</a></td><td>640 × 360 · 仅画面<br>653.791 秒</td><td>28,640,294 B</td><td>13.88 秒<br>2015.8 KiB/s</td></tr>
+<tr><td><a href="https://www.bilibili.com/video/BV1VY411d7mc?p=20" target="_blank" rel="noopener noreferrer">哔哩哔哩 · 合集 P20</a></td><td>852 × 480 · 仅画面<br>596.416 秒</td><td>43,687,302 B</td><td>27.66 秒<br>1542.6 KiB/s</td></tr>
+<tr><td><a href="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" target="_blank" rel="noopener noreferrer">flower.mp4</a></td><td>960 × 540 · 有声<br>5.055 秒</td><td>1,128,375 B</td><td>7.76 秒<br>141.9 KiB/s</td></tr>
+<tr><td><a href="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" target="_blank" rel="noopener noreferrer">flower.webm</a></td><td>960 × 540 · 有声<br>5.059 秒</td><td>554,058 B</td><td>2.22 秒<br>243.8 KiB/s</td></tr>
+<tr><td><a href="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" target="_blank" rel="noopener noreferrer">t-rex-roar.mp3</a></td><td>音效 2.074 秒</td><td>39,868 B</td><td>1.30 秒<br>30.0 KiB/s</td></tr>
+<tr><td><a href="https://interactive-examples.mdn.mozilla.net/media/cc0-images/grapefruit-slice-332-332.jpg" target="_blank" rel="noopener noreferrer">grapefruit-slice-332-332.jpg</a></td><td>图片 332 × 332</td><td>18,122 B</td><td>0.75 秒<br>23.6 KiB/s</td></tr>
+<tr><td><a href="https://www.flickr.com/photos/projectapolloarchive/22078734751/" target="_blank" rel="noopener noreferrer">Flickr · AS11-40-5903</a></td><td>图片 979 × 1023</td><td>228,181 B</td><td>2.44 秒<br>91.4 KiB/s</td></tr>
+<tr><td><a href="https://www.flickr.com/photos/image-catalog/17770108413/" target="_blank" rel="noopener noreferrer">Flickr · Small White Flowers</a></td><td>图片 1024 × 768</td><td>199,032 B</td><td>1.89 秒<br>102.8 KiB/s</td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/File:Bounce-ball.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons · Bounce-ball</a></td><td>960 × 540 · 仅画面<br>3.167 秒</td><td>39,243 B</td><td>1.19 秒<br>32.3 KiB/s</td></tr></tbody></table></div>
+<p class="sub">速度以最终文件字节数除以保存调用耗时计算，含网络等待、必要的二次解析和写盘，不含事后全片解码。不同文件大小、节点和访问时段无法直接比较。</p>
+<p>哔哩哔哩三个样本只选了独立视频轨，没有读取音轨。先验证 360p 单条，再在 <a href="https://www.bilibili.com/video/BV1VY411d7mc/">20 集开放电影合集</a>里按标题选择第 19 和 20 集，检查相同列表子目录以及 019、020 两个文件名前缀。带声播放列表及不同语言字幕另外用自制素材验证。</p>
+</section>
+<section id="matrix">
+<h2>平台与场景对照</h2>
+<div class="table"><table class="wide"><thead><tr><th>站点</th><th>单条</th><th>图片</th><th>作者主页或列表</th><th>直播或字幕</th><th>外网文件</th></tr></thead><tbody>
+<tr><td>哔哩哔哩</td><td>360p 画面通过</td><td>未测</td><td>分 P 选 2 集通过，主页列 4 条</td><td>未测</td><td>3 个无声 MP4</td></tr>
+<tr><td>抖音</td><td>分享页受限</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>小红书</td><td>示例链接失效</td><td>未验证</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>微博</td><td>识别到 1080p</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>快手</td><td>未找到直连媒体</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>微信视频号</td><td>仅测网页入口</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>YouTube</td><td>访问受限</td><td>未测</td><td>频道、列表各列 4 条</td><td>未测</td><td>未保存</td></tr>
+<tr><td>TikTok</td><td>网络或地区限制</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>Instagram</td><td>识别到 1280p</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>X</td><td>识别到 360p</td><td>未测</td><td>未测</td><td>字幕 1 种</td><td>未保存</td></tr>
+<tr><td>Facebook</td><td>识别到 1080p</td><td>未测</td><td>未测</td><td>未测</td><td>未保存</td></tr>
+<tr><td>Vimeo</td><td>识别到 720p</td><td>单页图片</td><td>未测</td><td>字幕 4 种</td><td>未保存</td></tr>
+<tr><td>Twitch</td><td>回放识别到 720p</td><td>未测</td><td>未测</td><td>直播未测</td><td>未保存</td></tr>
+<tr><td>Flickr</td><td>已打开两张图片</td><td>单张照片</td><td>未测</td><td>未测</td><td>2 个 JPG</td></tr>
+<tr><td>Wikimedia Commons</td><td>540p 画面通过</td><td>未测</td><td>未测</td><td>未测</td><td>1 个无声 WebM</td></tr>
+<tr><td>MDN</td><td>视频与音效通过</td><td>单张图片</td><td>未测</td><td>未测</td><td>4 个文件</td></tr>
+<tr><td>本地自制网页</td><td>视频、音频、图片</td><td>图片筛选</td><td>两集，240p 与 360p</td><td>分轨字幕、直播通过</td><td>文件已检查</td></tr></tbody></table></div>
+<p>表中的画质数值来自来源提供的图像高度。竖屏内容显示的数值可能与站点按钮上的分辨率名称不同。“未测”表示没有完成该场景的线上验证。公开列表、时间轴、图片、直播与回放分别核验。</p>
+</section>
+<section id="cn">
+<h2>国内平台的 15 个入口</h2>
+<div class="table"><table class="wide"><thead><tr><th>样本</th><th>解析结果</th><th>本次观察</th></tr></thead><tbody>
+<tr><td><a href="https://www.bilibili.com/video/BV1nK4y1Q7NK/" target="_blank" rel="noopener noreferrer">哔哩哔哩</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 360 / 480 / 720p</td></tr>
+<tr><td><a href="https://www.douyin.com/video/7494578413089459493" target="_blank" rel="noopener noreferrer">抖音</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://www.xiaohongshu.com/explore/6411cf99000000001300b6d9" target="_blank" rel="noopener noreferrer">小红书</a></td><td><span class="tag some">未取得</span></td><td>链接不存在或已失效，请更新网址</td></tr>
+<tr><td><a href="https://weibo.com/7827771738/N4xlMvjhI" target="_blank" rel="noopener noreferrer">微博</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 180 / 720 / 1080p</td></tr>
+<tr><td><a href="https://www.kuaishou.com/short-video/3x738e29pqt8k4w" target="_blank" rel="noopener noreferrer">快手作品</a></td><td><span class="tag some">未取得</span></td><td>未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源</td></tr>
+<tr><td><a href="https://www.kuaishou.com/short-video/3x2cvn2u7fq8k8s" target="_blank" rel="noopener noreferrer">快手第二条</a></td><td><span class="tag some">未取得</span></td><td>未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源</td></tr>
+<tr><td><a href="https://www.bilibili.com/video/BV1bK411W797" target="_blank" rel="noopener noreferrer">哔哩哔哩分P列表</a></td><td><span class="tag meta">仅列表</span></td><td>已列出 4 项，抽查上限为 4 项</td></tr>
+<tr><td><a href="https://space.bilibili.com/2/video" target="_blank" rel="noopener noreferrer">哔哩哔哩主页</a></td><td><span class="tag meta">仅列表</span></td><td>已列出 4 项，抽查上限为 4 项</td></tr>
+<tr><td><a href="https://www.douyin.com/video/6967592866732920044" target="_blank" rel="noopener noreferrer">抖音短片</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://www.xiaohongshu.com/discovery/item/674051740000000007027a15" target="_blank" rel="noopener noreferrer">小红书笔记</a></td><td><span class="tag some">未取得</span></td><td>链接不存在或已失效，请更新网址</td></tr>
+<tr><td><a href="https://channels.weixin.qq.com/" target="_blank" rel="noopener noreferrer">微信视频号入口</a></td><td><span class="tag some">未取得</span></td><td>未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源</td></tr>
+<tr><td><a href="https://v.douyin.com/NnVrRmaJ99M/" target="_blank" rel="noopener noreferrer">抖音校园短链</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://v.douyin.com/4xPoAszc8NI/" target="_blank" rel="noopener noreferrer">抖音第二条短链</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://v.kuaishou.com/uIKi47" target="_blank" rel="noopener noreferrer">快手校园短链</a></td><td><span class="tag some">未取得</span></td><td>未发现可下载媒体。请在浏览器播放后，用扩展检查页面资源</td></tr>
+<tr><td><a href="https://xhslink.com/o/1WiQ1QI6Uc0" target="_blank" rel="noopener noreferrer">小红书分享短链</a></td><td><span class="tag some">未取得</span></td><td>链接不存在或已失效，请更新网址</td></tr></tbody></table></div>
+<p>哔哩哔哩主页首次返回 412，复测列出了 4 项，<a href="data/earlier.json">首次响应记录</a>已保留。抖音和快手短链能跳转，但返回的网页没有可供当前桌面端直接保存的媒体。小红书样本返回页面失效。视频号仅检查了公开入口，未验证一条实际作品。</p>
+</section>
+<section id="world">
+<h2>海外平台及直链的 14 个入口</h2>
+<div class="table"><table class="wide"><thead><tr><th>样本</th><th>解析结果</th><th>本次观察</th></tr></thead><tbody>
+<tr><td><a href="https://www.youtube.com/watch?v=jNQXAC9IVRw" target="_blank" rel="noopener noreferrer">YouTube</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ" target="_blank" rel="noopener noreferrer">YouTube 第二条</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://www.youtube.com/@NASA/videos" target="_blank" rel="noopener noreferrer">YouTube 频道</a></td><td><span class="tag meta">仅列表</span></td><td>已列出 4 项，抽查上限为 4 项</td></tr>
+<tr><td><a href="https://www.youtube.com/playlist?list=PL590L5WQmH8fJ54F369BLDSqIwcs-TCfs" target="_blank" rel="noopener noreferrer">YouTube 列表</a></td><td><span class="tag meta">仅列表</span></td><td>已列出 4 项，抽查上限为 4 项</td></tr>
+<tr><td><a href="https://www.tiktok.com/@leenabhushan/video/6748451240264420610" target="_blank" rel="noopener noreferrer">TikTok</a></td><td><span class="tag some">未取得</span></td><td>当前网络或地区无法访问该来源，请在来源网站检查可用性</td></tr>
+<tr><td><a href="https://www.instagram.com/reel/Chunk8-jurw/" target="_blank" rel="noopener noreferrer">Instagram</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 840 / 1280p</td></tr>
+<tr><td><a href="https://x.com/BTNBrentYarina/status/705235433198714880" target="_blank" rel="noopener noreferrer">X</a></td><td><span class="tag some">未取得</span></td><td>无法建立安全连接，请检查系统时间和网络代理</td></tr>
+<tr><td><a href="https://x.com/LisPower1/status/1001551623938805763" target="_blank" rel="noopener noreferrer">X 第二条</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 180 / 360p，字幕 1 种</td></tr>
+<tr><td><a href="https://www.facebook.com/cnn/videos/10155529876156509/" target="_blank" rel="noopener noreferrer">Facebook 新闻</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 360 / 540 / 720 / 1080p</td></tr>
+<tr><td><a href="https://vimeo.com/76979871" target="_blank" rel="noopener noreferrer">Vimeo 样例</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，另有 1 张图，高度 270 / 360 / 540 / 720p，字幕 4 种</td></tr>
+<tr><td><a href="https://www.facebook.com/video.php?v=637842556329505" target="_blank" rel="noopener noreferrer">Facebook</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://vimeo.com/56015672" target="_blank" rel="noopener noreferrer">Vimeo</a></td><td><span class="tag some">未取得</span></td><td>来源站限制访问或需要登录。请在浏览器核实权限后，用插件选择可下载的资源</td></tr>
+<tr><td><a href="https://www.twitch.tv/videos/6528877" target="_blank" rel="noopener noreferrer">Twitch</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目，高度 226 / 360 / 480 / 720p</td></tr>
+<tr><td><a href="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" target="_blank" rel="noopener noreferrer">MDN 公共样片</a></td><td><span class="tag meta">已识别</span></td><td>1 个音视频条目</td></tr></tbody></table></div>
+<p>同一站点在不同页面上的结果会不同。X、Facebook 和 Vimeo 均出现一条受限、另一条可解析的情况。YouTube 列表可见时，单条播放资源仍可能受限。Twitch 的样本为回放。</p>
+</section>
+<section id="limits">
+<h2>使用范围与替代操作</h2>
+<ul><li>需要登录、地区权限或已过期的分享链接，请先在来源网站确认自己能否访问，并重新复制有效地址。</li><li>网页可播放时，在 Chrome 或 Edge 刷新网页并播放，打开拾流扩展，按类型选中允许保存的普通媒体，或直接提交网页链接。只在页面内可用的地址可能仍会失败。</li><li>受保护或加密的流不提供解密。扩展不传递登录凭据，也不能保证访问账号限定资源。</li><li>当前版本使用随附的固定版解析工具。来源站调整页面后可能需要升级解析工具或更新适配。<a href="https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md">yt-dlp 支持列表</a>不能作为逐站通过证明。</li></ul>
+</section>
+<section id="records">
+<h2>原始记录与来源</h2>
+<p>已移除临时资源地址及个人目录。以下 JSON 可用本地文本编辑器打开。</p><p><a href="data/sites.json">29 条公开网址</a> · <a href="data/bilibili.json">单条视频</a> · <a href="data/playlist.json">合集中两集</a> · <a href="data/direct.json">MDN 直链</a> · <a href="data/pages.json">图片与视频网页</a></p>
+<p>验证素材来自 <a href="https://peach.blender.org/about/">Blender Foundation 的 Big Buck Bunny</a>（CC BY 3.0）、<a href="https://orange.blender.org/press/">Orange Open Movie Project 的 Elephants Dream</a>（Blender Foundation 与 Netherlands Media Art Institute，CC BY 2.5）。这两部作品仅取独立画面轨用于验证。</p>
+<p>其他样本来自 MDN 的 CC0 示例目录、<a href="https://www.flickr.com/photos/projectapolloarchive/22078734751/">Project Apollo Archive</a>（Public Domain）、<a href="https://www.flickr.com/photos/image-catalog/17770108413/">Image Catalog</a>（CC0）和 <a href="https://commons.wikimedia.org/wiki/File:Bounce-ball.webm">Thecd3m 的 Bounce-ball</a>（CC BY-SA 4.0）。</p>
+<p>用于尝试公开短链的来源包括<a href="https://www.luas.edu.cn/_t1/2026/1017/c2577a139409/page.htm">兰州文理学院</a>、<a href="https://news.xjtu.edu.cn/info/1007/235514.htm">西安交通大学</a>、<a href="https://dag.jxufe.edu.cn/news-show-859.html">江西财经大学</a>和 <a href="https://linkdigest.dev/blog/xiaohongshu-share-links-have-two-domains">LinkDigest 的示例</a>。相关网页仅用作链接样本。</p>
+</section>
+<footer><span>拾流 FlowFetch 1.0.1 &nbsp; · &nbsp; 本地帮助</span><a href="#top">回到顶部 ↑</a></footer>
+</main></div></body></html>

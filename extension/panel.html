@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>拾流 · 网页媒体助手</title>
+<link rel="stylesheet" href="panel.css"></head>
+<body><header><img class="logo" src="icon32.png" alt=""><strong>拾流</strong><span class="site" id="site">网页媒体</span>
+<button id="host" title="检测桌面端连接" aria-label="检测桌面端连接" data-state="checking"><i></i><span>检测中</span></button>
+<button id="fresh" aria-label="重新识别" title="重新识别"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 6M20 4v7h-7"/></svg></button>
+<button id="float" aria-label="独立悬浮窗" title="独立悬浮窗"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><rect x="11" y="11" width="8" height="6" rx="1"/></svg></button>
+<button id="side" aria-label="固定到侧边栏" title="固定到侧边栏"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M15 4v16"/></svg></button></header>
+<nav id="types"><button class="active" data-kind="">全部</button><button data-kind="video">视频</button><button data-kind="stream">分段 / 直播</button><button data-kind="audio">音频</button><button data-kind="image">图片</button><button data-kind="subtitle">字幕</button><button data-kind="page" title="页面上的作品链接">作品</button></nav>
+<section class="filters"><input type="search" placeholder="名称、格式或网址" id="q"><select id="size" title="文件大小"><option value="0">大小不限</option><option value="102400">≥ 100 KB</option><option value="1048576">≥ 1 MB</option><option value="10485760">≥ 10 MB</option></select><select id="sort" title="排列顺序"><option value="new">最新</option><option value="large">大到小</option><option value="small">小到大</option><option value="type">格式</option></select></section>
+<div class="select"><label><input type="checkbox" id="all"> 全选</label><span id="count"></span><button id="clear">清空本页</button></div>
+<main id="rows"></main>
+<div id="message" role="status" hidden></div>
+<footer><button id="page">提取网页链接</button><button id="send" class="primary" disabled>发送到拾流</button></footer>
+<template id="card"><article><input type="checkbox"><button class="preview" title="预览"><span></span></button><div class="middle"><b></b><small></small></div>
+<button class="copy" title="复制网址" aria-label="复制网址"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5c0-1.2-.8-2-2-2H5Q3 3 3 5v8c0 1.4 1 2 2 2"/></svg></button><button class="go" title="发送到桌面端" aria-label="发送到桌面端"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></article></template>
+<dialog id="modal"><div class="title"><strong>资源预览</strong><button id="close" aria-label="关闭">✕</button></div><div id="viewer"></div><p id="info"></p><div id="saveRow" hidden><small id="saveHint">普通直链可由浏览器单独保存。</small><button id="saveBrowser">浏览器另存</button></div></dialog>
+<script src="preview.js"></script><script src="save.js"></script><script src="panel.js"></script>
+</body></html>

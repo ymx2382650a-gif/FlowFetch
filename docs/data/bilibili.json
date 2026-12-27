@@ -1,0 +1,25 @@
+{
+  "sample": "哔哩哔哩 · BV1Zs411o7Ee",
+  "url": "https://www.bilibili.com/video/BV1Zs411o7Ee/",
+  "kind": "video",
+  "ok": true,
+  "attribution": "Big Buck Bunny · Blender Foundation · CC BY 3.0 · 仅画面",
+  "license_source": "https://peach.blender.org/about/",
+  "variant": "30016",
+  "available": [
+    360,
+    480,
+    720
+  ],
+  "selected": 360,
+  "size": 26242968,
+  "elapsed": 14.859,
+  "download_seconds": 13.422,
+  "effective_kib_per_sec": 1909.4,
+  "width": 640,
+  "height": 360,
+  "audio": 0,
+  "video": 1,
+  "duration": 596.624,
+  "sha256": "59110622ae1de6b95555d94c22bf467e84ffa74cbe6fd743fb400a7ae688c88d"
+}
